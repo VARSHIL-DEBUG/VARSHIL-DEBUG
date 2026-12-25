@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Varshil 👋
 
-<!--
-**VARSHIL-DEBUG/VARSHIL-DEBUG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web apps with **TypeScript** and **JavaScript**. My recent projects focus on how people trade on campus and how service teams manage repairs.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### LoopMarket · TypeScript
+
+A marketplace for a verified university community. The goal is to give students, faculty, departments and vendors a shared place to buy and sell on campus.
+
+### Field Service & Complaint Tracking · JavaScript
+
+I worked on two web apps that support different parts of a service request.
+
+- **Complaint Register** gives office staff a place to log and track incoming requests.
+- **Service Desk** helps engineers plan visits, record repairs and submit expenses.
+
+*The source code for both projects is private.*
+
+[Explore my public repositories →](https://github.com/VARSHIL-DEBUG?tab=repositories)
